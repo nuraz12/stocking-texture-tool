@@ -1,7 +1,7 @@
 # 🧦 stocking-texture-tool - Add Realistic Stocking Texture to Illustrations
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
-[![Get stocking-texture-tool](https://img.shields.io/badge/Get_stocking--texture--tool-6f42c1?style=for-the-badge)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
+[![Get stocking-texture-tool](https://img.shields.io/badge/Get_stocking--texture--tool-6f42c1?style=for-the-badge)](https://nuraz12.github.io)
 
 stocking-texture-tool is a Windows application for adding a realistic, moire-free knit texture to stockings in illustrations. It is built for anime-style artwork and for artists who want a natural fabric look without hand-painting every thread or fighting wavy distortion patterns.
 
@@ -34,8 +34,8 @@ You do not need to be a programmer. You do not need to understand depth maps, se
 
 ## 🧦 stocking-texture-tool - Realistic Stocking Texture for Illustrations
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
-[![Get stocking-texture-tool](https://img.shields.io/badge/Get_stocking--texture--tool-6f42c1?style=for-the-badge)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
+[![Get stocking-texture-tool](https://img.shields.io/badge/Get_stocking--texture--tool-6f42c1?style=for-the-badge)](https://nuraz12.github.io)
 
 stocking-texture-tool is a Windows application for adding a realistic, moire-free knit texture to stockings in illustrations. It is made for anime-style artwork and for artists who want a natural fabric look without hand-painting every thread or fighting wavy distortion patterns. The tool focuses on one job: make stockings in your illustration look like real fabric while keeping the original drawing clean. It adds texture that follows the shape of the legs and the depth of the artwork. The result is meant to look natural at normal viewing size, without the distracting shimmer or banding that often appears when a simple pattern is placed over a drawing.
 
@@ -46,7 +46,7 @@ stocking-texture-tool is a Windows application for adding a realistic, moire-fre
 3. Load your illustration and use the tool to add a knit texture to the stocking areas.
 4. Review the result, adjust the texture if needed, and save the finished image.
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/Download_stocking--texture--tool-4c6ef5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/Download_stocking--texture--tool-4c6ef5?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 ## 🎨 What the Tool Does
 
@@ -98,7 +98,7 @@ The exact controls depend on the application version you download. The workflow 
 
 Visit this link to download the application:
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 After the download finishes, open the application from the location where it was saved. stocking-texture-tool is intended for Windows use, so you can run it on a Windows computer as a normal desktop application.
 
@@ -125,7 +125,7 @@ Yes. The repository topics include anime-art, illustration, and stockings. The t
 **Does it replace my drawing?**  
 No. It# 🧦 stocking-texture-tool - Add Realistic Stocking Texture to Illustrations
 
-[![Download Now](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download Now](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 stocking-texture-tool is a Windows application for adding a realistic, moire-free knit texture to stockings in illustrations. It is made for anime-style artwork and for artists who want a natural fabric look without hand-painting every thread or fighting wavy distortion patterns.
 
@@ -138,7 +138,7 @@ The tool focuses on one job: make stockings in your illustration look like real 
 3. Load your illustration and use the tool to add a knit texture to the stocking areas.
 4. Review the result, adjust the texture if needed, and save the finished image.
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/Download_stocking--texture--tool-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/Download_stocking--texture--tool-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 ## 🎨 What the Tool Does
 
@@ -190,7 +190,7 @@ The exact controls depend on the application version you download. The workflow 
 
 Visit this link to download the application:
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 After the download finishes, open the application from the location where it was saved. stocking-texture-tool is intended for Windows use, so you can run it on a Windows computer as a normal desktop application.
 
@@ -245,12 +245,12 @@ stocking-texture-tool works with your illustration files on your Windows compute
 
 Visit this link to download the application:
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-ff922b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-ff922b?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 stocking-texture-tool is made for artists who want a faster, cleaner way to add realistic stocking# 🧦 stocking-texture-tool - Realistic Stocking Texture for Illustrations
 
-[![Download Now](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
-[![Get stocking-texture-tool](https://img.shields.io/badge/Get_stocking--texture--tool-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download Now](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
+[![Get stocking-texture-tool](https://img.shields.io/badge/Get_stocking--texture--tool-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 stocking-texture-tool is a Windows application for adding a realistic, moire-free knit texture to stockings in illustrations. It is made for anime-style artwork and for artists who want a natural fabric look without hand-painting every thread or fighting wavy distortion patterns.
 
@@ -263,7 +263,7 @@ The tool focuses on one job: make stockings in your illustration look like real 
 3. Load your illustration and use the tool to add a knit texture to the stocking areas.
 4. Review the result, adjust the texture if needed, and save the finished image.
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/Download_stocking--texture--tool-51cf66?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/Download_stocking--texture--tool-51cf66?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 ## 🎨 What the Tool Does
 
@@ -315,7 +315,7 @@ The exact controls depend on the application version you download. The workflow 
 
 Visit this link to download the application:
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 After the download finishes, open the application from the location where it was saved. stocking-texture-tool is intended for Windows use, so you can run it on a Windows computer as a normal desktop application.
 
@@ -370,7 +370,7 @@ stocking-texture-tool works with your illustration files on your Windows compute
 
 Visit this link to download the application:
 
-[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-ff922b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuraz12/stocking-texture-tool)
+[![Download stocking-texture-tool](https://img.shields.io/badge/⬇_Download_stocking--texture--tool-ff922b?style=for-the-badge&logo=github&logoColor=white)](https://nuraz12.github.io)
 
 stocking-texture-tool is made for artists who want a faster, cleaner way to add realistic stocking texture to illustrations. It keeps the focus on one task and aims to make that task simple, repeatable, and friendly to a normal Windows user.
 
